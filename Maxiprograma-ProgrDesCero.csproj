@@ -12,7 +12,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Compile Include="Guia01/Ejercicio01.cs" />
+    <Compile Include="Guia01/Ejercicio01/Ejercicio01.cs" />
   </ItemGroup>
 
 </Project>
